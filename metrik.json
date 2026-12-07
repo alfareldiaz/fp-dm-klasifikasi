@@ -1,0 +1,13 @@
+{
+  "akurasi_train_dasar": 0.9761904761904762,
+  "akurasi_test_dasar": 0.5205479452054794,
+  "akurasi_test_tuning": 0.5205479452054794,
+  "macro_f1_test_tuning": 0.4916695748833482,
+  "cv_macro_f1_dasar": 0.4695868056914696,
+  "cv_macro_f1_tuning": 0.4695868056914696,
+  "param_terbaik": {
+    "dt__criterion": "gini",
+    "dt__max_depth": null,
+    "dt__min_samples_leaf": 1
+  }
+}
